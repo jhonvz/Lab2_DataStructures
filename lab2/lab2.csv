@@ -1,0 +1,2 @@
+INSERT;{"name":"dennis","dpi":"4981559841093","datebirth":"1974-05-02T01:29:03.706Z","address":"cambridge","companies":["Hermiston, Lakin and Jacobi","Parker Inc"]}
+PATCH;{"name":"dennis","dpi":"4981559841093","datebirth":"1974-05-02T01:29:03.706Z","address":"pinula","companies":["Hermiston, Lakin and Jacobi"]}
